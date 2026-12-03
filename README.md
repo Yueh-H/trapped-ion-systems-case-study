@@ -2,7 +2,7 @@
 
 This repository is a public, recruiter-facing map of a trapped-ion control workflow. It explains how pulse intent can move through compilation, deterministic scheduling, readout, analysis, and guarded calibration while keeping every evidence level explicit.
 
-[Open the interactive case study](https://yueh-h.github.io/trapped-ion-systems-engineering/)
+[Open the interactive case study](https://trapped-ion-systems-engineering.pages.dev/)
 
 ## Problem
 
@@ -37,11 +37,11 @@ The public case study presents a reviewable architecture for:
 
 ## Public walkthrough
 
-- [Measurement-aware timing](https://yueh-h.github.io/trapped-ion-systems-engineering/scope.html)
-- [Architecture and adapter boundaries](https://yueh-h.github.io/trapped-ion-systems-engineering/architecture.html)
-- [Verification lanes](https://yueh-h.github.io/trapped-ion-systems-engineering/verification.html)
-- [Circuit-to-readout path](https://yueh-h.github.io/trapped-ion-systems-engineering/fullstack.html)
-- [Evidence-gated calibration](https://yueh-h.github.io/trapped-ion-systems-engineering/calibration.html)
+- [Measurement-aware timing](https://trapped-ion-systems-engineering.pages.dev/scope)
+- [Architecture and adapter boundaries](https://trapped-ion-systems-engineering.pages.dev/architecture)
+- [Verification lanes](https://trapped-ion-systems-engineering.pages.dev/verification)
+- [Circuit-to-readout path](https://trapped-ion-systems-engineering.pages.dev/fullstack)
+- [Evidence-gated calibration](https://trapped-ion-systems-engineering.pages.dev/calibration)
 
 ## Confidentiality boundary
 
